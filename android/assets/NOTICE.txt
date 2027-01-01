@@ -1,0 +1,7 @@
+PhoneMic uses ZXing Core 3.5.3 for offline QR decoding.
+Copyright ZXing authors. Licensed under the Apache License, Version 2.0.
+See LICENSE-ZXing.txt and https://github.com/zxing/zxing.
+
+PhoneMic uses Concentus 1.0.2 (pure Java Opus codec) for 48 kHz voice encoding.
+Copyright Xiph.Org Foundation and Concentus contributors. Licensed under the BSD 3-Clause License.
+See LICENSE-Concentus.txt and https://github.com/lostromb/concentus.
